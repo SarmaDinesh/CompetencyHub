@@ -33,7 +33,7 @@ services:
     # No "ports:" -- reachable only by other containers on this network.
 
   kafka:
-    image: apache/kafka:4.3.1
+    image: apache/kafka:4.4.0
     container_name: chub-kafka
     restart: unless-stopped
     environment:
